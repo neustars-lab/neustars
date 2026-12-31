@@ -104,6 +104,11 @@ Please cite the paper of each model that you use.
 
 Most parameters were taken from the collection of B. Sun, S. Bhattiprolu, J. M. Lattimer, *Compiled properties of nucleonic matter and nuclear and neutron star models from non-relativistic and relativistic interactions*, [Phys. Rev. C 109, 055801 (2024)](https://doi.org/10.1103/PhysRevC.109.055801). Where that work names a private communication of M. Dutra as the source of a model, the model is used as given there.
 
+Large collections that test these models against nuclear matter:
+
+- Dutra, Lourenco, Sa Martins et al., Phys.Rev.C 85 035201 (2012): [Skyrme Interaction and Nuclear Matter Constraints](https://doi.org/10.1103/PhysRevC.85.035201)
+- Dutra, Lourenço, Avancini et al., Phys.Rev.C 90 055203 (2014): [Relativistic Mean-Field Hadronic Models under Nuclear Matter Constraints](https://doi.org/10.1103/PhysRevC.90.055203)
+
 ## Papers of the models
 
 - [Aboussir, Pearson, Dutta et al., Nucl.Phys.A 549 155 (1992)](https://doi.org/10.1016/0375-9474(92)90038-L): `SkSC4`
