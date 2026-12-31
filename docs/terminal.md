@@ -216,7 +216,7 @@ Every option has its function: `where`, `allowed`, `sort`, `compare`, `observabl
 ## Limits
 
 - `--observables` and `--allowed` say whether a curve passes through a published region. This is not a probability. Some measurements exclude each other, so name those that you trust.
-- PNG and PDF figures are drawn by the graphics of the Mac; on Linux there is only SVG. PDF and SVG stay sharp at every size. More than 30 curves are drawn alike, without a legend.
+- PNG and PDF figures are drawn by the graphics of the Mac, and on Linux by Matplotlib. PDF and SVG stay sharp at every size. More than 30 curves are drawn alike, without a legend.
 - `--T`, `--S` and `hot` need a model with meson fields, so not every model can be used there. `neustars models --system hot` lists those that can.
 
 (terminal-references)=

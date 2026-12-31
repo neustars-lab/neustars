@@ -24,7 +24,6 @@ neustars run ns NL3 IOPB DD2 --plot MR --save mr.pdf
 ```
 
 Files of `--out` and `--save` are written into `~/neustars/exports`, unless you give a full path.
-On Linux, figures are saved as SVG: write `mr.svg`.
 
 ```python
 import neustars
