@@ -8,5 +8,7 @@ html_theme = "furo"
 html_title = "NEUSTARS"
 exclude_patterns = ["_build"]
 html_static_path = ["_static"]
+html_css_files = ["copy.css"]
+html_js_files = ["copy.js"]
 html_logo = "_static/logo.svg"
 html_favicon = "_static/logo.svg"

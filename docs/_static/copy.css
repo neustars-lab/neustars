@@ -1,0 +1,9 @@
+div.highlight { position: relative; }
+button.copy {
+  position: absolute; top: .4rem; right: .4rem; padding: .1rem .5rem;
+  font: inherit; font-size: .75rem; line-height: 1.5; cursor: pointer;
+  color: var(--color-foreground-secondary); background: var(--color-background-primary);
+  border: 1px solid var(--color-background-border); border-radius: .25rem;
+}
+button.copy:hover, button.copy:focus-visible { color: var(--color-foreground-primary); border-color: currentColor; }
+@media print { button.copy { display: none; } }
