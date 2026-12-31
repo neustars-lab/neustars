@@ -3,8 +3,8 @@
 (what-you-need)=
 ## What you need
 
-- A Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
-- Python 3.12 for this version of NEUSTARS.
+- A Mac with Apple silicon (M1 or newer) and macOS 14 or newer, or Linux with an Intel or AMD processor (Ubuntu 20.04 or newer).
+- Python 3.12 or newer.
 
 Other systems are not supported yet.
 

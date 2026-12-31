@@ -8,7 +8,8 @@ temperature can be added.
 
 The manual is at [neustars.readthedocs.io](https://neustars.readthedocs.io).
 
-This version is for Macs with Apple silicon, macOS 14 or newer, and Python 3.12.
+It needs Python 3.12 or newer, and runs on Macs with Apple silicon (macOS 14 or newer) and on Linux with an Intel or AMD
+processor (Ubuntu 20.04 or newer).
 
 ## Install
 
@@ -23,6 +24,7 @@ neustars run ns NL3 IOPB DD2 --plot MR --save mr.pdf
 ```
 
 Files of `--out` and `--save` are written into `~/neustars/exports`, unless you give a full path.
+On Linux, figures are saved as SVG: write `mr.svg`.
 
 ```python
 import neustars
