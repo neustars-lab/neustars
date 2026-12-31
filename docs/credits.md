@@ -1,5 +1,9 @@
 # Data Credits
 
+**Cite the original sources.** If you use a model, an equation of state or a data set, please cite the original paper, not only NEUSTARS.
+The models and data are the work of their authors and are given here as they are. We take no responsibility for their
+correctness, or for results and decisions that come from their use.
+
 Please cite the paper and the data of each measurement that you show.
 
 ## Contours of mass and radius
@@ -93,3 +97,174 @@ Only the numbers given in these papers are used.
 - Shlomo, S.; Kolomietz, V.M.; Colò, G. (2006), *Deducing the nuclear-matter incompressibility coefficient from data on isoscalar compression modes*. Eur.Phys.J.A 30 23. [10.1140/epja/i2006-10100-3](https://doi.org/10.1140/epja/i2006-10100-3)
 - Adhikari, D. et al. (2021), *Accurate Determination of the Neutron Skin Thickness of ^208Pb through Parity-Violation in Electron Scattering*. Phys.Rev.Lett. 126 172502. [arXiv:2102.10767](https://arxiv.org/abs/2102.10767), [10.1103/PhysRevLett.126.172502](https://doi.org/10.1103/PhysRevLett.126.172502)
 - Adhikari, D. et al. (2022), *Precision Determination of the Neutral Weak Form Factor of <math display="inline"><mrow><mmultiscripts><mrow><mi>Ca</mi></mrow><mprescripts/><none/><mrow><mn>48</mn></mrow></mmultiscripts></mrow></math>*. Phys.Rev.Lett. 129 042501. [arXiv:2205.11593](https://arxiv.org/abs/2205.11593), [10.1103/PhysRevLett.129.042501](https://doi.org/10.1103/PhysRevLett.129.042501)
+
+## Models
+
+Please cite the paper of each model that you use.
+
+Most parameters were taken from the collection of B. Sun, S. Bhattiprolu, J. M. Lattimer, *Compiled properties of nucleonic matter and nuclear and neutron star models from non-relativistic and relativistic interactions*, [Phys. Rev. C 109, 055801 (2024)](https://doi.org/10.1103/PhysRevC.109.055801). Where that work names a private communication of M. Dutra as the source of a model, the model is used as given there.
+
+## Papers of the models
+
+- [Aboussir, Pearson, Dutta et al., Nucl.Phys.A 549 155 (1992)](https://doi.org/10.1016/0375-9474(92)90038-L): `SkSC4`
+- [Agrawal, Dhiman, Kumar, Phys.Rev.C 73 034319 (2006)](https://doi.org/10.1103/PhysRevC.73.034319): `GSkI`, `GSkII`, `SSK`
+- [Agrawal, Phys.Rev.C 81 034323 (2010)](https://doi.org/10.1103/PhysRevC.81.034323): `BKA20`, `BKA22`, `BKA24`, `BSR1`, `BSR10`, `BSR11`, `BSR12`, `BSR13`, `BSR14`, `BSR15`, `BSR16`, `BSR17`, `BSR18`, `BSR19`, `BSR2`, `BSR20`, `BSR21`, `BSR22`, `BSR3`, `BSR4`, `BSR5`, `BSR6`, `BSR7`, `BSR8`, `BSR9`
+- [Agrawal, Shlomo, Au, Phys.Rev.C 68 031304 (2003)](https://doi.org/10.1103/PhysRevC.68.031304): `SK255`, `SK272`
+- [Agrawal, Shlomo, Au, Phys.Rev.C 72 014310 (2005)](https://doi.org/10.1103/PhysRevC.72.014310): `KDE`, `KDE0v`, `KDE0v1`
+- [Alex Brown, Phys.Rev.C 58 220 (1998)](https://doi.org/10.1103/PhysRevC.58.220): `SKX`, `SKXce`, `SKXm`
+- [Alford, Brodie, Haber et al., Phys.Rev.C 106 055804 (2022)](https://doi.org/10.1103/PhysRevC.106.055804): `QMC-RMF1`, `QMC-RMF2`, `QMC-RMF3`, `QMC-RMF4`
+- [Bartel, Quentin, Brack et al., Nucl.Phys.A 386 79 (1982)](https://doi.org/10.1016/0375-9474(82)90403-1): `SkM*`
+- [Beiner, Flocard, van Giai et al., Nucl.Phys.A 238 29 (1975)](https://doi.org/10.1016/0375-9474(75)90338-3): `SIII`, `SIV`, `SV`, `SVI`
+- [Bender, Rutz, Reinhard et al., Phys.Rev.C 60 034304 (1999)](https://doi.org/10.1103/PhysRevC.60.034304): `NL-VT1`, `NLZ`, `NLZ2`
+- [Bennour, Heenen, Bonche et al., Phys.Rev.C 40 2834 (1989)](https://doi.org/10.1103/PhysRevC.40.2834): `SkMP`
+- [Blaizot, Berger, Decharge et al., Nucl.Phys.A 591 435 (1995)](https://doi.org/10.1016/0375-9474(95)00294-B): `D1`, `D1S`, `D250`, `D260`, `D280`, `D300`
+- [Brown, Shen, Hillhouse et al., Phys.Rev.C 76 034305 (2007)](https://doi.org/10.1103/PhysRevC.76.034305): `Skxs15`, `Skxs20`, `Skxs25`
+- [Bunta, Gmuca, Phys.Rev.C 68 054318 (2003)](https://doi.org/10.1103/PhysRevC.68.054318): `HD`, `LB`, `MB`, `HC`, `LA`, `MA`, `HA`, `HB`
+- [Burvenich, Madland, Maruhn et al., Phys.Rev.C 65 044308 (2002)](https://doi.org/10.1103/PhysRevC.65.044308): `PC-F1`, `PC-F2`, `PC-F3`, `PC-F4`
+- [Cai, Chen, Phys.Rev.C 85 024302 (2012)](https://doi.org/10.1103/PhysRevC.85.024302): `FSU-I`, `FSU-II`, `FSU-III`, `FSU-IV`, `FSU-V`
+- [Cao, Lombardo, Shen et al., Phys.Rev.C 73 014313 (2006)](https://doi.org/10.1103/PhysRevC.73.014313): `LNS`
+- [Centelles, Del Estal, Vinas, Nucl.Phys.A 635 193 (1998)](https://doi.org/10.1016/S0375-9474(98)00167-5): `NL1J4`, `NL1J5`, `NLM`, `NLM2`, `NLM3`, `NLM4`, `NLM5`, `NLM6`, `RSk1*`
+- [Centelles, Vinas, Barranco et al., Nucl.Phys.A 537 486 (1992)](https://doi.org/10.1016/0375-9474(92)90365-Q): `SRK3M5`, `SRK3M7`
+- [Chabanat, Bonche, Haensel et al., Nucl.Phys.A 635 231 (1998)](https://doi.org/10.1016/S0375-9474(98)00180-8): `SLy4`, `SLy5`, `SLy6`, `SLy7`, `SLy10`
+- [Chabanat, Meyer, Bonche et al., Nucl.Phys.A 627 710 (1997)](https://doi.org/10.1016/S0375-9474(97)00596-4): `SLy230a`, `SLy230b`
+- [Chabanat, PhD thesis, Université Claude Bernard Lyon 1 (1995)](https://inis.iaea.org/records/xc9nk-apg87): `SLy0`, `SLy1`, `SLy2`, `SLy3`, `SLy8`, `SLy9`
+- [Chamel, Goriely, Pearson, Nucl.Phys.A 812 72 (2008)](https://doi.org/10.1016/j.nuclphysa.2008.08.015): `BSk16`
+- [Chamel, Goriely, Pearson, Phys.Rev.C 80 065804 (2009)](https://doi.org/10.1103/PhysRevC.80.065804): `BSk18`
+- [Chappert, Girod, Hilaire, Phys.Lett.B 668 420 (2008)](https://doi.org/10.1016/j.physletb.2008.09.017): `D1N`
+- [Chen, Ko, Li et al., Phys.Rev.C 82 024321 (2010)](https://doi.org/10.1103/PhysRevC.82.024321): `MSL0`
+- [Chen, Piekarewicz, Phys.Lett.B 748 284 (2015)](https://doi.org/10.1016/j.physletb.2015.07.020): `FSUGarnet`
+- [Chen, Piekarewicz, Phys.Rev.C 90 044305 (2014)](https://doi.org/10.1103/PhysRevC.90.044305): `FSU2`
+- [Chung, Wang, Santiago et al., Eur.Phys.J.A 9 453 (2000)](https://doi.org/10.1007/s100500070003): `NLRA`
+- [Dadi, Phys.Rev.C 82 025203 (2010)](https://doi.org/10.1103/PhysRevC.82.025203): `RMF201`, `RMF301`, `RMF302`, `RMF303`, `RMF304`, `RMF305`, `RMF306`, `RMF307`, `RMF308`, `RMF309`, `RMF310`, `RMF311`, `RMF312`, `RMF313`, `RMF314`, `RMF315`, `RMF316`, `RMF317`, `RMF401`, `RMF402`, `RMF403`, `RMF404`, `RMF405`, `RMF406`, `RMF407`, `RMF408`, `RMF409`, `RMF410`, `RMF411`, `RMF412`, `RMF413`, `RMF414`, `RMF415`, `RMF416`, `RMF417`, `RMF418`, `RMF419`, `RMF420`, `RMF421`, `RMF422`, `RMF423`, `RMF424`, `RMF425`, `RMF426`, `RMF427`, `RMF428`, `RMF429`, `RMF430`, `RMF431`, `RMF432`, `RMF433`, `RMF434`
+- [Del Estal, Centelles, Vinas et al., Phys.Rev.C 63 024314 (2001)](https://doi.org/10.1103/PhysRevC.63.024314): `TM1*`
+- [Dhiman, Kumar, Agrawal, Phys.Rev.C 76 045801 (2007)](https://doi.org/10.1103/PhysRevC.76.045801): `BSR1`, `BSR2`, `BSR3`, `BSR4`, `BSR5`, `BSR6`, `BSR7`, `BSR8`, `BSR9`, `BSR10`, `BSR11`, `BSR12`, `BSR13`, `BSR14`, `BSR15`, `BSR16`, `BSR17`, `BSR18`, `BSR19`, `BSR20`, `BSR21`, `BSR22`
+- [Dobaczewski, Flocard, Treiner, Nucl.Phys.A 422 103 (1984)](https://doi.org/10.1016/0375-9474(84)90433-0): `SkP`
+- [Farine, Pearson, Tondeur, Nucl.Phys.A 696 396 (2001)](https://doi.org/10.1016/S0375-9474(01)01136-8): `MSk5*`, `SkSP.1`
+- [Farine, Von-Eiff, Schuck et al., J.Phys.G 25 863 (1999)](https://doi.org/10.1088/0954-3899/25/4/056): `D1P`
+- [Fattoyev, Horowitz, Piekarewicz et al., Phys.Rev.C 102 065805 (2020)](https://doi.org/10.1103/PhysRevC.102.065805): `BigApple`
+- [Fattoyev, Piekarewicz, Phys.Rev.C 82 025805 (2010)](https://doi.org/10.1103/PhysRevC.82.025805): `MS3`, `IUFSU`, `XS`
+- [Friedrich, Reinhard, Phys.Rev.C 33 335 (1986)](https://doi.org/10.1103/PhysRevC.33.335): `E`, `Es`, `Gs`, `Rs`, `T`, `Z`, `Zs`, `Zs*`
+- [Furnstahl, Serot, Tang, Nucl.Phys.A 615 441 (1997)](https://doi.org/10.1016/S0375-9474(96)00472-1): `Q1`, `C1`, `G1`, `G2`
+- [Ghosh, Phatak, Sahu, Z.Phys.A 352 457 (1995)](https://doi.org/10.1007/BF01299764): `GPS`
+- [Giannoni, Quentin, Phys.Rev.C 21 2076 (1980)](https://doi.org/10.1103/PhysRevC.21.2076): `SIII*`, `SVII`
+- [Glendenning, Moszkowski, Phys.Rev.Lett. 67 2414 (1991)](https://doi.org/10.1103/PhysRevLett.67.2414): `GM1`, `GM2`, `GM3`
+- [Glendenning, Phys.Lett.B 114 392 (1982)](https://doi.org/10.1016/0370-2693(82)90078-8): `GL82`
+- [Glendenning, Springer, New York (Astronomy and Astrophysics Library) (1997)](https://doi.org/10.1007/978-1-4684-0491-3): `GL97`
+- [Glendenning, Springer, New York (Astronomy and Astrophysics Library) (2000)](https://link.springer.com/book/9780387989778): `GL1`, `GL2`, `GL3`, `GL4`, `GL5`, `GL6`, `GL7`, `GL8`, `GL9`
+- [Gmuca, Nucl.Phys.A 547 447 (1992)](https://doi.org/10.1016/0375-9474(92)90032-F): `BM-A`, `BM-B`, `BM-C`, `DJM`, `DJM-C`
+- [Gmuca, Z.Phys.A 342 387 (1992)](https://doi.org/10.1007/BF01294948): `SMFT1`, `SMFT2`, `EMFT1`, `EMFT2`
+- [Gonzalez-Boquera, Centelles, Viñas et al., Phys.Lett.B 779 195 (2018)](https://doi.org/10.1016/j.physletb.2018.02.005): `D1M*`
+- [Goriely, Chamel, Pearson, Phys.Rev.C 82 035804 (2010)](https://doi.org/10.1103/PhysRevC.82.035804): `BSk19`, `BSk20`, `BSk21`
+- [Goriely, Chamel, Pearson, Phys.Rev.C 88 024308 (2013)](https://doi.org/10.1103/PhysRevC.88.024308): `BSk22`, `BSk23`, `BSk24`, `BSk25`, `BSk26`
+- [Goriely, Chamel, Pearson, Phys.Rev.Lett. 102 152503 (2009)](https://doi.org/10.1103/PhysRevLett.102.152503): `BSk17`
+- [Goriely, Hilaire, Girod et al., Phys.Rev.Lett. 102 242501 (2009)](https://doi.org/10.1103/PhysRevLett.102.242501): `D1M`
+- [Goriely, Pearson, Phys.Rev.C 77 031301 (2008)](https://doi.org/10.1103/PhysRevC.77.031301): `BSk15`
+- [Goriely, Samyn, Bender et al., Phys.Rev.C 68 054325 (2003)](https://doi.org/10.1103/PhysRevC.68.054325): `BSk4`, `BSk5`, `BSk6`, `BSk7`
+- [Goriely, Samyn, Heenen et al., Phys.Rev.C 66 024326 (2002)](https://doi.org/10.1103/PhysRevC.66.024326): `BSk2`, `BSk2'`
+- [Goriely, Samyn, Pearson et al., Nucl.Phys.A 750 425 (2005)](https://doi.org/10.1016/j.nuclphysa.2005.01.009): `BSk9`
+- [Goriely, Samyn, Pearson, Nucl.Phys.A 773 279 (2006)](https://doi.org/10.1016/j.nuclphysa.2006.05.002): `BSk10`, `BSk11`, `BSk12`, `BSk13`
+- [Goriely, Samyn, Pearson, Phys.Rev.C 75 064312 (2007)](https://doi.org/10.1103/PhysRevC.75.064312): `BSk14`
+- [Goriely, Tondeur, Pearson, Atom.Data Nucl.Data Tabl. 77 311 (2001)](https://doi.org/10.1006/adnd.2000.0857): `MSk7`, `MSk8`, `MSk9`
+- [Guichon, Matevosyan, Sandulescu et al., Nucl.Phys.A 772 1 (2006)](https://doi.org/10.1016/j.nuclphysa.2006.04.002): `SQMC600`, `SQMC650`, `SQMC700`, `SQMC750`
+- [Guichon, Thomas, Phys.Rev.Lett. 93 132502 (2004)](https://doi.org/10.1103/PhysRevLett.93.132502): `SQMC1`, `SQMC2`, `SQMC3`
+- [Gómez, Prieto, Navarro, Nucl.Phys.A 549 125 (1992)](https://doi.org/10.1016/0375-9474(92)90070-Z): `SkS1`, `SkS2`, `SkS3`, `SkS4`
+- [Haddad, Europhys.Lett. 48 505 (1999)](https://doi.org/10.1209/epl/i1999-00512-5): `H1`, `RMF202`, `RMF203`, `RMF204`, `RMF205`, `RMF206`
+- [Haidari, Sharma, Nucl.Phys.A 803 159 (2008)](https://doi.org/10.1016/j.nuclphysa.2008.02.296): `SIG-OM`
+- [Hornick, Tolos, Zacchi et al., Phys.Rev.C 98 065804 (2018)](https://doi.org/10.1103/PhysRevC.98.065804): `HTZCS`
+- [Horowitz, Piekarewicz, Phys.Rev.C 66 055803 (2002)](https://doi.org/10.1103/PhysRevC.66.055803): `NL3v1`, `NL3v2`, `NL3v3`, `NL3v4`, `NL3v5`, `NL3v6`, `S271v1`, `S271v2`, `S271v3`, `S271v4`, `S271v5`, `S271v6`, `Z271s1`, `Z271s2`, `Z271s3`, `Z271s4`, `Z271s5`, `Z271s6`, `Z271v1`, `Z271v2`, `Z271v3`, `Z271v4`, `Z271v5`, `Z271v6`
+- [Horowitz, Piekarewicz, Phys.Rev.Lett. 86 5647 (2001)](https://doi.org/10.1103/PhysRevLett.86.5647): `S271`, `Z271`
+- [Klahn, Blaschke, Typel et al., Phys.Rev.C 74 035802 (2006)](https://doi.org/10.1103/PhysRevC.74.035802): `DDF`
+- [Klupfel, Reinhard, Burvenich et al., Phys.Rev.C 79 034310 (2009)](https://doi.org/10.1103/PhysRevC.79.034310): `SV-bas`, `SV-min`, `SV-K218`, `SV-K226`, `SV-K241`, `SV-Kap00`, `SV-Kap02`, `SV-Kap06`, `SV-mas07`, `SV-mas08`, `SV-mas10`, `SV-sym28`, `SV-sym32`, `SV-sym34`, `SV-tls`
+- [Ko, Pauli, Brack et al., Nucl.Phys.A 236 269 (1974)](https://doi.org/10.1016/0375-9474(74)90254-1): `SkT`
+- [Kortelainen, McDonnell, Nazarewicz et al., Phys.Rev.C 85 024304 (2012)](https://doi.org/10.1103/PhysRevC.85.024304): `UNEDF0`, `UNEDF1`
+- [Krivine, Treiner, Bohigas, Nucl.Phys.A 336 155 (1980)](https://doi.org/10.1016/0375-9474(80)90618-1): `SkM`
+- [Kumar, Agrawal, Dhiman, Phys.Rev.C 74 034323 (2006)](https://doi.org/10.1103/PhysRevC.74.034323): `FSUGZ00`, `FSUGZ03`, `FSUGZ06`
+- [Kumar, Agrawal, Patra, Phys.Rev.C 97 045806 (2018)](https://doi.org/10.1103/PhysRevC.97.045806): `IOPB`
+- [Kumar, Singh, Agrawal et al., Nucl.Phys.A 966 197 (2017)](https://doi.org/10.1016/j.nuclphysa.2017.07.001): `G3`
+- [Köhler, Nucl.Phys.A 258 301 (1976)](https://doi.org/10.1016/0375-9474(76)90008-7): `SKa`, `SKb`
+- [Lalazissis, Karatzikos, Fossion et al., Phys.Lett.B 671 36 (2009)](https://doi.org/10.1016/j.physletb.2008.11.070): `NL3*`
+- [Lalazissis, Konig, Ring, Phys.Rev.C 55 540 (1997)](https://doi.org/10.1103/PhysRevC.55.540): `NL3`, `NL3-II`, `NLSH`
+- [Lalazissis, Niksic, Vretenar et al., Phys.Rev.C 71 024312 (2005)](https://doi.org/10.1103/PhysRevC.71.024312): `DD-ME2`
+- [Lattimer, Ravenhall, Astrophys.J. 223 314 (1978)](https://doi.org/10.1086/156265): `SI'`
+- [Lee, Mekjian, Phys.Rev.C 63 044605 (2001)](https://doi.org/10.1103/PhysRevC.63.044605): `PRC45`, `ZR1a`, `ZR1b`, `ZR1c`, `ZR2a`, `ZR2b`, `ZR2c`, `ZR3a`, `ZR3b`, `ZR3c`
+- [Lesinski, Bender, Bennaceur et al., Phys.Rev.C 76 014312 (2007)](https://doi.org/10.1103/PhysRevC.76.014312): `T11`, `T12`, `T13`, `T14`, `T15`, `T16`, `T21`, `T22`, `T23`, `T24`, `T25`, `T26`, `T3`, `T31`, `T32`, `T33`, `T34`, `T35`, `T36`, `T41`, `T42`, `T43`, `T44`, `T45`, `T46`, `T51`, `T52`, `T53`, `T54`, `T55`, `T56`, `T6`, `T61`, `T62`, `T63`, `T64`, `T65`, `T66`
+- [Lesinski, Bennaceur, Duguet et al., Phys.Rev.C 74 044315 (2006)](https://doi.org/10.1103/PhysRevC.74.044315): `f-`, `f+`, `f0`
+- [Li, Heenen, Phys.Rev.C 54 1617 (1996)](https://doi.org/10.1103/PhysRevC.54.1617): `SkM1`
+- [Li, J.Phys.G 17 1 (1991)](https://doi.org/10.1088/0954-3899/17/1/002): `Gs1`, `Gs2`, `Gs3`, `Gs4`, `Gs5`, `Gs6`
+- [Li, Schulze, Phys.Rev.C 78 028801 (2008)](https://doi.org/10.1103/PhysRevC.78.028801): `BHF BOB (Li 2008)`, `BHF V18 (Li 2008)`, `BHF N93 (Li 2008)`, `BHF UIX (Li 2008)`
+- [Li, Sedrakian, Astrophys.J. 957 41 (2023)](https://doi.org/10.3847/1538-4357/acfa73): `MPE`
+- [Lim, Holt, Phys.Rev.C 95 065805 (2017)](https://doi.org/10.1103/PhysRevC.95.065805): `Skchi414`, `Skchi450`, `Skchi500`
+- [Liu, Greco, Baran et al., Phys.Rev.C 65 045201 (2002)](https://doi.org/10.1103/PhysRevC.65.045201): `NLρ`
+- [Liu, Zhang, Li et al., Phys.Rev.C 106 025801 (2022)](https://doi.org/10.1103/PhysRevC.106.025801): `BHF V18 (2022)`
+- [Long, Meng, Van Giai et al., Phys.Rev.C 69 034319 (2004)](https://doi.org/10.1103/PhysRevC.69.034319): `PK1`, `PKDD`
+- [Margueron, Navarro, Van Giai, Phys.Rev.C 66 014303 (2002)](https://doi.org/10.1103/PhysRevC.66.014303): `Skz-1`, `Skz0`, `Skz1`, `Skz2`, `Skz3`, `Skz4`
+- [Menezes, Providencia, Phys.Rev.C 70 058801 (2004)](https://doi.org/10.1103/PhysRevC.70.058801): `NLδ`
+- [Miyatsu, Cheoun, Kim et al., Phys.Lett.B 843 138013 (2023)](https://doi.org/10.1016/j.physletb.2023.138013): `FSUGarnet`, `IOPB-I`
+- [Mondal, Agrawal, Centelles et al., Phys.Rev.C 93 064303 (2016)](https://doi.org/10.1103/PhysRevC.93.064303): `SINPA`, `SINPB`
+- [Mueller, Serot, Nucl.Phys.A 606 508 (1996)](https://doi.org/10.1016/0375-9474(96)00187-X): `MS2`
+- [Muller, Serot, Phys.Rev.C 52 2072 (1995)](https://doi.org/10.1103/PhysRevC.52.2072): `MS1`
+- [Nazarewicz, Dobaczewski, Werner et al., Phys.Rev.C 53 740 (1996)](https://doi.org/10.1103/PhysRevC.53.740): `SkI6`
+- [Nerlo-Pomorska, Sykut, Int.J.Mod.Phys.E 13 75 (2004)](https://doi.org/10.1142/S0218301304001758): `NL4`
+- [Niksic, Vretenar, Finelli et al., Phys.Rev.C 66 024306 (2002)](https://doi.org/10.1103/PhysRevC.66.024306): `DD-ME1`
+- [Obaid, Alzubadi, East Eur.J.Phys. 2023 76 (2023)](https://doi.org/10.26565/2312-4334-2023-2-05): `Skxcsb`, `Skxta`, `Skxtb`
+- [Onsi, Przysiezniak, Pearson, Phys.Rev.C 50 460 (1994)](https://doi.org/10.1103/PhysRevC.50.460): `SkSC5`, `SkSC6`, `SkSC10`
+- [Otsuka, Matsuo, Abe, Phys.Rev.Lett. 97 162501 (2006)](https://doi.org/10.1103/PhysRevLett.97.162501): `GT2`
+- [Pearson, Aboussir, Dutta et al., Nucl.Phys.A 528 1 (1991)](https://doi.org/10.1016/0375-9474(91)90418-6): `SkSC1`, `SkSC2`, `SkSC3`
+- [Pearson, Goriely, Phys.Rev.C 64 027301 (2001)](https://doi.org/10.1103/PhysRevC.64.027301): `v070`, `v075`, `v080`, `v090`, `v100`, `v105`, `v110`
+- [Pearson, Nayak, Nucl.Phys.A 668 163 (2000)](https://doi.org/10.1016/S0375-9474(99)00431-5): `SkSC4o`, `SkSC14`, `SkSC15`
+- [Pethick, Ravenhall, Lorenz, Nucl.Phys.A 584 675 (1995)](https://doi.org/10.1016/0375-9474(94)00506-I): `SkSC11`
+- [Piekarewicz, Centelles, Phys.Rev.C 79 054311 (2009)](https://doi.org/10.1103/PhysRevC.79.054311): `Hybrid`
+- [Piekarewicz, Phys.Rev.C 66 034305 (2002)](https://doi.org/10.1103/PhysRevC.66.034305): `FAMA1`, `FAMA2`, `FAMA3`, `FAMA4`, `FAMA5`, `FAMB1`, `FAMB2`, `FAMB3`, `FAMB4`, `FAMB5`, `FAMC1`, `FAMC2`, `FAMC3`, `FAMC4`, `FAMC5`
+- [Piekarewicz, Weppner, Nucl.Phys.A 778 10 (2006)](https://doi.org/10.1016/j.nuclphysa.2006.08.004): `FSUGold4`, `FSUGold5`
+- [Pradhan, Chatterjee, Gandhi et al., Nucl.Phys.A 1030 122578 (2023)](https://doi.org/10.1016/j.nuclphysa.2022.122578): `PCSB0`, `PCSB1`, `PCSB2`, `PCSB3`, `PCSB4`, `PCSB5`
+- [Rashdan, Mod.Phys.Lett.A 15 1287 (2000)](https://doi.org/10.1142/S0217732300001663): `SKRA`
+- [Rashdan, Phys.Rev.C 63 044303 (2001)](https://doi.org/10.1103/PhysRevC.63.044303): `NLRA1`
+- [Rayet, Arnould, Tondeur et al., Astron.Astrophys. 116 183 (1982)](https://ui.adsabs.harvard.edu/abs/1982A%26A...116..183R/abstract): `RATP`
+- [Reinhard, Dean, Nazarewicz et al., Phys.Rev.C 60 014316 (1999)](https://doi.org/10.1103/PhysRevC.60.014316): `SkO`, `SkO'`
+- [Reinhard, Flocard, Nucl.Phys.A 584 467 (1995)](https://doi.org/10.1016/0375-9474(94)00770-N): `SkI1`, `SkI2`, `SkI3`, `SkI4`, `SkI5`
+- [Reinhard, Rept.Prog.Phys. 52 439 (1989)](https://doi.org/10.1088/0034-4885/52/4/002): `L1`, `L2`, `L3`, `LHS`, `LW`, `LZ`, `NL1`, `NL2`, `NLB1`, `NLB2`
+- [Reinhard, Z.Phys.A 329 257 (1988)](https://doi.org/10.1007/BF01290231): `NLS`
+- [Rufa, Reinhard, Maruhn et al., Phys.Rev.C 38 390 (1988)](https://doi.org/10.1103/PhysRevC.38.390): `CS`, `E`, `ER`, `VT`
+- [Rusnak, Furnstahl, Nucl.Phys.A 627 495 (1997)](https://doi.org/10.1016/S0375-9474(97)00598-8): `FZ0`
+- [Samyn, Goriely, Bender et al., Phys.Rev.C 70 044309 (2004)](https://doi.org/10.1103/PhysRevC.70.044309): `BSk8`
+- [Samyn, Goriely, Heenen et al., Nucl.Phys.A 700 142 (2002)](https://doi.org/10.1016/S0375-9474(01)01316-1): `BSk1`
+- [Samyn, Goriely, Pearson, Nucl.Phys.A 725 69 (2003)](https://doi.org/10.1016/S0375-9474(03)01578-1): `BSk3`
+- [Serot, Rept.Prog.Phys. 55 1855 (1992)](https://doi.org/10.1088/0034-4885/55/11/001): `NLD`
+- [Serot, Walecka, Int.J.Mod.Phys.E 6 515 (1997)](https://doi.org/10.1142/S0218301397000299): `NLB`, `NLC`
+- [Sharma, Farhan, Mythili, Phys.Rev.C 61 054306 (2000)](https://doi.org/10.1103/PhysRevC.61.054306): `NLSV1`, `NLSV2`
+- [Sharma, Lalazissis, Konig et al., Phys.Rev.Lett. 74 3744 (1995)](https://doi.org/10.1103/PhysRevLett.74.3744): `MSkA`
+- [Sharma, Phys.Lett.B 666 140 (2008)](https://doi.org/10.1016/j.physletb.2008.07.005): `SVI-1`, `SVI-2`
+- [Shen, Colò, Roca-Maza, Phys.Rev.C 99 034322 (2019)](https://doi.org/10.1103/PhysRevC.99.034322): `SAMi`, `SAMi-T`
+- [Shen, Han, Guo, Phys.Rev.C 80 024604 (2009)](https://doi.org/10.1103/PhysRevC.80.024604): `SGOI`, `SGOII`
+- [Shen, Ji, Hu et al., Astrophys.J. 891 148 (2020)](https://doi.org/10.3847/1538-4357/ab72fd): `TM1e`
+- [Steiner, Prakash, Lattimer et al., Phys.Rept. 411 325 (2005)](https://doi.org/10.1016/j.physrep.2005.02.004): `NRAPR`
+- [Sugahara, Toki, Nucl.Phys.A 579 557 (1994)](https://doi.org/10.1016/0375-9474(94)90923-7): `TM1`, `TM2`
+- [Sulaksono, Mart, Bahri, Phys.Rev.C 71 034312 (2005)](https://doi.org/10.1103/PhysRevC.71.034312): `P-067`, `P-070`, `P-075`, `P-080`
+- [Sulaksono, Mart, Phys.Rev.C 74 045806 (2006)](https://doi.org/10.1103/PhysRevC.74.045806): `G2*`, `Z271*`
+- [Tagami, Wakasa, Takechi et al., Results Phys. 33 105155 (2022)](https://doi.org/10.1016/j.rinp.2021.105155): `D1MK`, `D1PK`
+- [Taninah, Agbemava, Afanasjev et al., Phys.Lett.B 800 135065 (2020)](https://doi.org/10.1016/j.physletb.2019.135065): `DD-MEX`
+- [Todd-Rutel, Piekarewicz, Phys.Rev.Lett. 95 122501 (2005)](https://doi.org/10.1103/PhysRevLett.95.122501): `FSUGold`
+- [Tolos, Centelles, Ramos, Astrophys.J. 834 3 (2017)](https://doi.org/10.3847/1538-4357/834/1/3): `FSU2H`, `FSU2R`, `FSU2L47`, `FSU2L48`, `FSU2L49`, `FSU2L50`, `FSU2L52`
+- [Tondeur, Brack, Farine et al., Nucl.Phys.A 420 297 (1984)](https://doi.org/10.1016/0375-9474(84)90444-5): `T1`, `T1*`, `T2`, `T3*`, `T4`, `T5`, `T7`, `T8`, `T9`
+- [Tondeur, Goriely, Pearson et al., Phys.Rev.C 62 024308 (2000)](https://doi.org/10.1103/PhysRevC.62.024308): `MSk1`, `MSk2`, `MSk3`, `MSk4`, `MSk5`, `MSk6`
+- [Treiner, Krivine, J.Phys.G 2 285 (1976)](https://doi.org/10.1088/0305-4616/2/5/006): `SkTK`
+- [Typel, Alvear Terrero, Eur.Phys.J.A 56 160 (2020)](https://doi.org/10.1140/epja/s10050-020-00172-2): `DDV`, `DDVT`, `DDVTD`
+- [Typel, Phys.Rev.C 71 064301 (2005)](https://doi.org/10.1103/PhysRevC.71.064301): `DD`
+- [Typel, Ropke, Klahn et al., Phys.Rev.C 81 015803 (2010)](https://doi.org/10.1103/PhysRevC.81.015803): `DD2`
+- [Typel, Wolter, Nucl.Phys.A 656 331 (1999)](https://doi.org/10.1016/S0375-9474(99)00310-3): `TW-99`, `TW99`
+- [van Giai, Sagawa, Phys.Lett.B 106 379 (1981)](https://doi.org/10.1016/0370-2693(81)90646-8): `SGI`, `SGII`
+- [Vautherin, Brink, Phys.Rev.C 5 626 (1972)](https://doi.org/10.1103/PhysRevC.5.626): `SI`, `SII`
+- [Wei, Lu, Burgio et al., Eur.Phys.J.A 56 63 (2020)](https://doi.org/10.1140/epja/s10050-020-00058-3): `BHF BOB (Wei 2020)`, `BHF V18 (Wei 2020)`, `BHF N93 (Wei 2020)`, `BHF UIX (Wei 2020)`
+- [Wei, Zhao, Wang et al., Chin.Phys.C 44 074107 (2020)](https://doi.org/10.1088/1674-1137/44/7/074107): `DD-LZ1`
+- [Xia, Maruyama, Li et al., Commun.Theor.Phys. 74 095303 (2022)](https://doi.org/10.1088/1572-9494/ac71fd): `MTVTC`, `DDME-X`
+- [Zhao, Li, Yao et al., Phys.Rev.C 82 054319 (2010)](https://doi.org/10.1103/PhysRevC.82.054319): `PC-PK1`
+
+## Crusts
+
+- `SLy`: Douchin and Haensel, [Astron. Astrophys. 380, 151 (2001)](https://doi.org/10.1051/0004-6361:20011402), as fitted by Read et al., [Phys. Rev. D 79, 124032 (2009)](https://doi.org/10.1103/PhysRevD.79.124032)
+- `BPS-NV`: Baym, Pethick and Sutherland, [Astrophys. J. 170, 299 (1971)](https://doi.org/10.1086/151216); Negele and Vautherin, [Nucl. Phys. A 207, 298 (1973)](https://doi.org/10.1016/0375-9474(73)90349-7)
+- `HZD-NV`: Haensel, Zdunik and Dobaczewski, Astron. Astrophys. 222, 353 (1989); Negele and Vautherin, as above
+
+## CompOSE
+
+The list of tables names the equations of state of [CompOSE](https://compose.obspm.fr) with their papers. The tables themselves are not part of this package. Who uses one cites CompOSE and the papers of the table.

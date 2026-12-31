@@ -36,5 +36,9 @@ shows all commands. Results are plain `.dat` and `.json` files in `~/neustars`; 
 
 ## Licence and citation
 
+**Cite the original sources.** If you use a model, an equation of state or a data set, please cite the original paper, not only NEUSTARS.
+The models and data are the work of their authors and are given here as they are. We take no responsibility for their
+correctness, or for results and decisions that come from their use.
+
 NEUSTARS is free for research and teaching. It may not be sold, changed or passed on; see `LICENSE.txt`. Please name NEUSTARS
 with its version, and cite the papers of the models and observations that you use. Every result comes with their BibTeX entries.

@@ -15,6 +15,10 @@ python3 -m pip install neustars
 neustars run ns NL3 IOPB DD2 --plot MR
 ```
 
+**Cite the original sources.** If you use a model, an equation of state or a data set, please cite the original paper, not only NEUSTARS.
+The models and data are the work of their authors and are given here as they are. We take no responsibility for their
+correctness, or for results and decisions that come from their use.
+
 - New here? Begin with [Installation](install.md) and then [First Steps in Python](python.md).
 - For the terminal and shell scripts: [Command Line and Python](terminal.md).
 - For the physics: [Structure of the Models](structure.md), [Equations](equations.md) and [Quantities](quantities.md).
