@@ -11,7 +11,7 @@ This is the first public version. It is for Macs with Apple silicon, macOS 14 or
 ## Install
 
 ```bash
-python3.12 -m pip install neustars
+python -m pip install neustars
 ```
 
 ## Use

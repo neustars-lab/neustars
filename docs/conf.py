@@ -1,0 +1,12 @@
+project = "NEUSTARS"
+copyright = "2026, Harish Chandra Das"
+author = "Harish Chandra Das"
+extensions = ["myst_parser"]
+myst_enable_extensions = ["dollarmath"]
+myst_heading_anchors = 2
+html_theme = "furo"
+html_title = "NEUSTARS"
+exclude_patterns = ["_build"]
+html_static_path = ["_static"]
+html_logo = "_static/logo.svg"
+html_favicon = "_static/logo.svg"
