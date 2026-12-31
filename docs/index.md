@@ -11,7 +11,7 @@ builds neutron stars: their masses, radii, tidal deformabilities and oscillation
 temperature can be added. Use it in a terminal, in your own Python programs, or on screens in your browser.
 
 ```bash
-python -m pip install neustars
+python3 -m pip install neustars
 neustars run ns NL3 IOPB DD2 --plot MR
 ```
 
