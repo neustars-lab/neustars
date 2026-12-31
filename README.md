@@ -6,7 +6,9 @@ NEUSTARS takes a model of the forces between nucleons and calculates the equatio
 builds neutron stars: their masses, radii, tidal deformabilities and oscillations. Hyperons, dark matter and a finite
 temperature can be added.
 
-This is the first public version. It is for Macs with Apple silicon, macOS 14 or newer, and Python 3.12.
+The manual is at [neustars.readthedocs.io](https://neustars.readthedocs.io).
+
+This version is for Macs with Apple silicon, macOS 14 or newer, and Python 3.12.
 
 ## Install
 
@@ -29,7 +31,7 @@ r = neustars.run("ns", "NL3")
 print(r["M@max"], r.table("sequence")["R"])
 ```
 
-`neustars serve` prints the address of the screens, for a browser on the same computer; the manual is there. `neustars --help`
+`neustars serve` prints the address of the screens, for a browser on the same computer. `neustars --help`
 shows all commands. Results are plain `.dat` and `.json` files in `~/neustars`; `neustars folder PATH` chooses another folder.
 
 ## Licence and citation
