@@ -26,8 +26,9 @@ header { position: sticky; top: 0; z-index: 2; background: var(--night); border-
 .brand img { width: 34px; height: 34px; }
 nav { display: flex; gap: 1.25rem; min-width: 0; overflow-x: auto; scrollbar-width: none; }
 nav::-webkit-scrollbar { display: none; }
-nav a { white-space: nowrap; padding: .3rem 0; color: var(--soft); text-decoration: none; font-size: .95rem; }
+nav a { white-space: nowrap; padding: .3rem 0; border-bottom: 2px solid transparent; color: var(--soft); text-decoration: none; font-size: .95rem; }
 nav a:hover { color: var(--ink); }
+nav a[aria-current] { color: var(--core); border-color: var(--core); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: center; padding-top: 2.5rem; padding-bottom: 5rem; }
 h1 { margin: 0; font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1; letter-spacing: -.01em; font-weight: 700; color: var(--core); }
 .full { margin: .9rem 0 0; color: var(--soft); font-size: 1rem; }
@@ -103,7 +104,7 @@ footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.5rem; color: var
 <body>
 <header><div class="wrap bar">
   <a class="brand" href="#top"><img src="logo.svg" alt="" width="34" height="34">NEUSTARS</a>
-  <nav aria-label="Main"><a href="#install">Install</a><a href="#use">Use</a><a href="#models">Models</a><a href="#options">Options</a><a href="#observations">Observations</a><a href="#numbers">Numbers</a><a href="#physics">Physics</a><a href="#help">Help</a><a href="#cite">Cite</a></nav>
+  <nav aria-label="Main"><a href="#results">Results</a><a href="#install">Install</a><a href="#use">Use</a><a href="#models">Models</a><a href="#options">Options</a><a href="#observations">Observations</a><a href="#numbers">Numbers</a><a href="#physics">Physics</a><a href="#help">Help</a><a href="#cite">Cite</a></nav>
 </div></header>
 
 <main id="top">
@@ -372,6 +373,30 @@ document.querySelectorAll('.copy').forEach(button => button.addEventListener('cl
   button.classList.add('ok'); button.setAttribute('aria-label', 'Copied');
   setTimeout(() => { button.classList.remove('ok'); button.setAttribute('aria-label', label); }, 1500);
 }));
+
+// The menu shows the section that is being read.
+const menu = document.querySelector('nav');
+const entries = [...menu.querySelectorAll('a')].map(link => ({ link, section: $(link.hash.slice(1)) }));
+let shown = null, clicked = null, waiting = false;
+function mark() {
+  waiting = false;
+  const left = document.documentElement.scrollHeight - innerHeight - scrollY;
+  const line = Math.max(innerHeight * .3, innerHeight - left);      // moves down at the end of the page, so the last sections get their turn
+  const now = clicked || entries.filter(e => e.section.getBoundingClientRect().top <= line).pop() || null;
+  if (now === shown) return;
+  if (shown) shown.link.removeAttribute('aria-current');
+  shown = now;
+  if (!now) return;
+  now.link.setAttribute('aria-current', 'true');
+  const a = now.link.getBoundingClientRect(), b = menu.getBoundingClientRect();
+  menu.scrollLeft += a.left + a.width / 2 - b.left - b.width / 2;   // on a narrow screen the menu scrolls too
+}
+const later = () => { if (!waiting) { waiting = true; requestAnimationFrame(mark); } };
+entries.forEach(e => e.link.addEventListener('click', () => { clicked = e; later(); }));
+['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(t => addEventListener(t, () => { clicked = null; }, { passive: true }));
+addEventListener('scroll', later, { passive: true });
+addEventListener('resize', later);
+mark();
 </script>
 </body>
 </html>
