@@ -1,0 +1,8 @@
+# GitHub Pages publishes only the website (index.html and logo.svg).
+# The manual in docs/ is built by Read the Docs; its equations contain {{ }}, which Jekyll cannot read.
+title: NEUSTARS
+exclude:
+  - docs
+  - DATA.md
+  - README.md
+  - LICENSE.txt
