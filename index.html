@@ -98,6 +98,14 @@ section li { margin-bottom: .35rem; }
 footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.5rem; color: var(--soft); font-size: .92rem; }
 @media (max-width: 860px) { .hero, .pair, .split { grid-template-columns: minmax(0, 1fr); } .hero { padding-top: 1rem; padding-bottom: 3.5rem; } .does { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 @media (max-width: 560px) { .does, .does.two { grid-template-columns: minmax(0, 1fr); } section { padding: 3rem 0; } }
+@media (max-width: 700px) {        /* phones: logo in the middle above, menu at the bottom of the screen */
+  html { scroll-padding-bottom: 4rem; }
+  .bar { justify-content: center; }
+  nav { position: fixed; left: 0; right: 0; bottom: 0; gap: 0; padding: 0 .5rem; background: var(--night); border-top: 1px solid var(--line); }
+  nav a { flex: none; padding: .7rem .8rem .8rem; border-bottom: 0; border-top: 2px solid transparent; }
+  nav a:focus-visible { outline-offset: -3px; }
+  footer { padding-bottom: 5.5rem; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
