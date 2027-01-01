@@ -25,7 +25,7 @@ A larger slope of the symmetry energy usually goes with larger stars. Of these t
 
 | Quantity | Name in results | SLy4 | NL3 |
 | --- | --- | --- | --- |
-| $R\ (1.4)$ | `R@1.4` | 11.69 | 14.79 |
+| $R\ (1.4)$ | `R@1.4` | 11.69 | 14.55 |
 
 (physics-options)=
 ## Conventions
@@ -53,8 +53,8 @@ A larger slope of the symmetry energy usually goes with larger stars. Of these t
 | Saturation properties of NL3, FSUGold, DD2, PC-PK1, SLy4, D1M | agree with the tables of Sun et al. (2024) |
 | 262 RMF models | agree with Table VII of Dutra et al. (2014) |
 | SLy as a piecewise polytrope (Read et al. 2009) | $M_{\max}$ 2.048 M☉, $R_{1.4}$ 11.72 km, $\Lambda_{1.4}$ 296 |
-| NL3 | $M_{\max}$ 2.77 M☉, $R_{1.4}$ 14.8 km |
-| DD2 | $M_{\max}$ 2.42 M☉, $R_{1.4}$ 13.2 km, $\Lambda_{1.4}$ 686 |
+| NL3 | $M_{\max}$ 2.77 M☉, $R_{1.4}$ 14.6 km |
+| DD2 | $M_{\max}$ 2.42 M☉, $R_{1.4}$ 13.1 km, $\Lambda_{1.4}$ 686 |
 | Neutron decay without repulsion | $M_{\max}$ about 0.7 M☉, as in McKeen et al. (2018) and Baym et al. (2018) |
 
 Two of them, calculated with this version:
@@ -64,7 +64,7 @@ Two of them, calculated with this version:
 | Quantity | Name in results | DD2 |
 | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.42 |
-| $R\ (1.4)$ | `R@1.4` | 13.2 |
+| $R\ (1.4)$ | `R@1.4` | 13.1 |
 | $\Lambda \ (1.4)$ | `Lambda@1.4` | 686 |
 
 **Check your numbers: SLy as a piecewise polytrope, made in My models with its usual numbers**

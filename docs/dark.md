@@ -21,9 +21,9 @@ This screen puts dark matter into neutron stars. There are five kinds. In three 
 | Quantity | Name in results | NL3 |
 | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.593 |
-| $R\ (\mathrm{max})$ | `R@max` | 12.91 |
-| $R\ (1.4)$ | `R@1.4` | 14.28 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` | 925 |
+| $R\ (\mathrm{max})$ | `R@max` | 12.85 |
+| $R\ (1.4)$ | `R@1.4` | 14.06 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` | 922 |
 | $M_{\chi }\ (\mathrm{max})$ | `M_chi@max` | 0.1296 |
 | $R_{\chi }\ (\mathrm{max})$ | `R_chi@max` | 4.40 |
 | $R_{\chi }\ (1.4)$ | `R_chi@1.4` | 6.62 |

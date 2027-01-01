@@ -53,8 +53,8 @@ On this screen you add models of your own. There are four ways: by numbers, by a
 | $L$ | `L` | 60.0 |  |
 | $M^{*}/M$ | `Mstar` | 0.650 |  |
 | $M\ (\mathrm{max})$ | `M@max` | 2.527 | 2.527 |
-| $R\ (1.4)$ | `R@1.4` | 13.23 | 13.23 |
-| $R\ (\mathrm{max})$ | `R@max` |  | 12.09 |
+| $R\ (1.4)$ | `R@1.4` | 13.17 | 13.17 |
+| $R\ (\mathrm{max})$ | `R@max` |  | 12.08 |
 | $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 687 |
 
 NEUSTARS finds the RMF couplings that give these properties. Not every set of numbers has a solution; the message then says so.
@@ -97,9 +97,9 @@ NEUSTARS finds the RMF couplings that give these properties. Not every set of nu
 | Quantity | Name in results | Preview | Example B |
 | --- | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.008 | 2.008 |
-| $R\ (1.4)$ | `R@1.4` | 12.55 | 12.55 |
-| $R\ (\mathrm{max})$ | `R@max` |  | 10.20 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 401 |
+| $R\ (1.4)$ | `R@1.4` | 12.62 | 12.62 |
+| $R\ (\mathrm{max})$ | `R@max` |  | 10.22 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 402 |
 
 The table begins at 0.06 fm⁻³, so the crust that you choose in Neutron stars is used below it. A table that begins at 10⁻⁶ fm⁻³ or lower is used with its own crust.
 
@@ -128,9 +128,9 @@ u = n/n0
 | $J$ | `J` | 31.97 |  |
 | $L$ | `L` | 57.0 |  |
 | $M\ (\mathrm{max})$ | `M@max` | 2.059 | 2.059 |
-| $R\ (1.4)$ | `R@1.4` | 12.19 | 12.19 |
-| $R\ (\mathrm{max})$ | `R@max` |  | 10.32 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 387 |
+| $R\ (1.4)$ | `R@1.4` | 12.12 | 12.12 |
+| $R\ (\mathrm{max})$ | `R@max` |  | 10.30 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 386 |
 
 A note says that the speed of sound is above that of light from 1.4 fm⁻³ on. The heaviest star has less than that in its centre, 1.15 fm⁻³, so its mass is not affected.
 
@@ -159,8 +159,8 @@ A note says that the speed of sound is above that of light from 1.4 fm⁻³ on. 
 | $J$ | `J` | 31.97 |  |
 | $L$ | `L` | 50.0 |  |
 | $M\ (\mathrm{max})$ | `M@max` | 2.053 | 2.053 |
-| $R\ (1.4)$ | `R@1.4` | 12.02 | 12.02 |
-| $R\ (\mathrm{max})$ | `R@max` |  | 10.24 |
+| $R\ (1.4)$ | `R@1.4` | 12.08 | 12.08 |
+| $R\ (\mathrm{max})$ | `R@max` |  | 10.26 |
 | $\Lambda \ (1.4)$ | `Lambda@1.4` |  | 365 |
 
 The new term $1.5\,u\,\delta^4$ MeV makes neutron matter stiffer but does not change $J$, which belongs to $\delta^2$.

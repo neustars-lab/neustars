@@ -479,7 +479,15 @@ $$
 
 The transition density ${n_t}$ is where $V_{\mathrm{ther}}$ last turns positive between 0.03 and $0.16\ \mathrm{fm}^{-3}$ along beta equilibrium, and ${P_t}$ is the pressure there. If there is no such place, the crust is joined at $0.08\ \mathrm{fm}^{-3}$. Matter with hyperons uses the transition of its nucleons.
 
-Below $n_t$ the EOS is a crust table: outer crust of Haensel, Zdunik and Dobaczewski (HZD) or Baym, Pethick and Sutherland (BPS) with the inner crust of Negele and Vautherin (NV), or SLy for both. Crust points with more pressure than the start of the core are left out. Hot matter has a cold crust, joined at $0.06\ \mathrm{fm}^{-3}$ (BHF fits: 0.08).
+Below $n_t$ the EOS is a crust table: outer crust of Haensel, Zdunik and Dobaczewski (HZD) or Baym, Pethick and Sutherland (BPS) with the inner crust of Negele and Vautherin (NV), or SLy for both. These crusts were made with other nuclear forces than the core, so their chemical potential $\mu=(\varepsilon+P)/n$ is seldom that of the core at $n_t$. A jump there would make the radius wrong by up to 0.3 km. The crust table is therefore used only up to a density $n_1$, and a smooth curve leads from there to the core:
+
+**Joint of crust and core**
+
+$$
+n=\frac{dP}{d\mu},\qquad \varepsilon=n\mu-P
+$$
+
+$P(\mu)$ is a cubic with the right $P$ and $n$ at both ends, and $n_1$ is the highest density of the crust table for which $n$ rises all along it. If there is none, $n$ rises from $n_1$ as the sum of a straight line and a power of $\mu-\mu_1$. A few cores have no pressure at $n_t$. Then the crust is joined with a jump, and a note says so. Hot matter keeps that jump. It has a cold crust, joined at $0.06\ \mathrm{fm}^{-3}$ (BHF fits: 0.08).
 
 **Papers**
 

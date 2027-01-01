@@ -21,7 +21,7 @@ This screen holds 50 measurements of neutron stars, gravitational waves and nucl
 
 | Quantity | Name in results | NL3 | SLy4 |
 | --- | --- | --- | --- |
-| $R\ (1.4)$ | `R@1.4` | 14.79 | 11.69 |
+| $R\ (1.4)$ | `R@1.4` | 14.55 | 11.69 |
 | $M\ (\mathrm{max})$ | `M@max` | 2.774 | 2.051 |
 
 (sky-options)=

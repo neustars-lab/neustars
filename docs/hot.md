@@ -25,7 +25,9 @@ This screen calculates matter in beta equilibrium at a fixed temperature or a fi
 | $R\ (1.4)$ | `R@1.4` | 15.21 |
 | $\Lambda \ (1.4)$ | `Lambda@1.4` | 1404 |
 
-The heaviest star hardly changes, but the star of 1.4 M☉ is 0.4 km larger than the cold one.
+The heaviest star hardly changes, but the star of 1.4 M☉ is 0.4 km larger than with T = 0 on this screen, 14.80 km.
+
+Do not compare it with the 14.55 km of [Neutron Stars](stars.md): cold stars join their crust in another way, which alone makes 0.2 km here.
 
 (hot-options)=
 ## Options

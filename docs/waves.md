@@ -24,7 +24,7 @@ This screen shows what gravitational waves can tell about the models: the tidal 
 | $\Lambda \ (1.4)$ | `Lambda@1.4` | 299 |
 | $k_{2}\ (1.4)$ | `k2@1.4` | 0.0777 |
 | $f_{f}\ (l=2)\ (1.4)$ | `f_nonradial@1.4` | 1.930 |
-| $f_{F}\ (\mathrm{radial})\ (1.4)$ | `f_radial@1.4` | 3.011 |
+| $f_{F}\ (\mathrm{radial})\ (1.4)$ | `f_radial@1.4` | 3.012 |
 
 (waves-chirp)=
 ## Chirp mass and two stars

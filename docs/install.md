@@ -29,7 +29,7 @@ python3 -m pip install neustars
 neustars run ns NL3
 ```
 
-The heaviest star of NL3 has 2.774 solar masses and a radius of 13.33 km.
+The heaviest star of NL3 has 2.774 solar masses and a radius of 13.27 km.
 
 ## Update and remove
 

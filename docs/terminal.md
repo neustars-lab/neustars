@@ -27,9 +27,9 @@ This calculates neutron stars of three models at the same time and prints a tabl
 | Quantity | Name in results | NL3 |
 | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.774 |
-| $R\ (\mathrm{max})$ | `R@max` | 13.33 |
-| $R\ (1.4)$ | `R@1.4` | 14.79 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1276 |
+| $R\ (\mathrm{max})$ | `R@max` | 13.27 |
+| $R\ (1.4)$ | `R@1.4` | 14.55 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1274 |
 
 (terminal-options)=
 ## Commands and options

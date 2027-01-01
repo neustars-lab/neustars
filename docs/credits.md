@@ -225,6 +225,7 @@ Large collections that test these models against nuclear matter:
 - [Rashdan, Mod.Phys.Lett.A 15 1287 (2000)](https://doi.org/10.1142/S0217732300001663): `SKRA`
 - [Rashdan, Phys.Rev.C 63 044303 (2001)](https://doi.org/10.1103/PhysRevC.63.044303): `NLRA1`
 - [Rayet, Arnould, Tondeur et al., Astron.Astrophys. 116 183 (1982)](https://ui.adsabs.harvard.edu/abs/1982A%26A...116..183R/abstract): `RATP`
+- [Reed, Fattoyev, Horowitz et al., Phys.Rev.C 109 035803 (2024)](https://doi.org/10.1103/PhysRevC.109.035803): `DINOa`, `DINOb`, `DINOc`
 - [Reinhard, Dean, Nazarewicz et al., Phys.Rev.C 60 014316 (1999)](https://doi.org/10.1103/PhysRevC.60.014316): `SkO`, `SkO'`
 - [Reinhard, Flocard, Nucl.Phys.A 584 467 (1995)](https://doi.org/10.1016/0375-9474(94)00770-N): `SkI1`, `SkI2`, `SkI3`, `SkI4`, `SkI5`
 - [Reinhard, Rept.Prog.Phys. 52 439 (1989)](https://doi.org/10.1088/0034-4885/52/4/002): `L1`, `L2`, `L3`, `LHS`, `LW`, `LZ`, `NL1`, `NL2`, `NLB1`, `NLB2`

@@ -24,23 +24,23 @@ The matter in the core is in beta equilibrium and has no net charge. Below the c
 | Quantity | Name in results | NL3 |
 | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.774 |
-| $R\ (\mathrm{max})$ | `R@max` | 13.33 |
+| $R\ (\mathrm{max})$ | `R@max` | 13.27 |
 | $n_{c}\ (\mathrm{max})$ | `nc@max` | 0.668 |
-| $R\ (1.4)$ | `R@1.4` | 14.79 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1276 |
-| $I\ (1.4)$ | `I@1.4` | 2.023 |
+| $R\ (1.4)$ | `R@1.4` | 14.55 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1274 |
+| $I\ (1.4)$ | `I@1.4` | 2.022 |
 | $n_{\mathrm{DU}}$ | `n_DU_e` | 0.2045 |
-| $M_{\mathrm{DU}}$ | `M_DU_e` | 0.833 |
+| $M_{\mathrm{DU}}$ | `M_DU_e` | 0.832 |
 
 **Check your numbers: NL3 with hyperons, SU(6) couplings**
 
 | Quantity | Name in results | NL3 |
 | --- | --- | --- |
 | $M\ (\mathrm{max})$ | `M@max` | 2.316 |
-| $R\ (\mathrm{max})$ | `R@max` | 12.87 |
+| $R\ (\mathrm{max})$ | `R@max` | 12.80 |
 | $n_{c}\ (\mathrm{max})$ | `nc@max` | 0.780 |
-| $R\ (1.4)$ | `R@1.4` | 14.79 |
-| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1276 |
+| $R\ (1.4)$ | `R@1.4` | 14.55 |
+| $\Lambda \ (1.4)$ | `Lambda@1.4` | 1274 |
 | $n_{\Lambda}$ | `n_Lambda` | 0.288 |
 | $n_{\Xi^{-}}$ | `n_Xi-` | 0.358 |
 
@@ -70,7 +70,7 @@ All families of [Nuclear Matter](matter.md) can be used, and also CompOSE tables
 (stars-crust)=
 ## Crust
 
-The crust is joined at the density $n_{t}$ where uniform matter becomes unstable. NEUSTARS looks for it between 0.03 and 0.16 fm⁻³. If there is none, the crust is joined at 0.08 fm⁻³. A table with its own crust keeps it.
+The crust is joined at the density $n_{t}$ where uniform matter becomes unstable. NEUSTARS looks for it between 0.03 and 0.16 fm⁻³. If there is none, the crust is joined at 0.08 fm⁻³. Crust and core have the same pressure and chemical potential where they meet. A table with its own crust keeps it.
 
 (stars-figures)=
 ## Figures and tables
