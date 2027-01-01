@@ -20,11 +20,13 @@ body { margin: 0; background: var(--night); color: var(--ink); font: 400 1.05rem
 a { color: var(--core); text-underline-offset: .2em; }
 :focus-visible { outline: 2px solid var(--core); outline-offset: 3px; border-radius: 4px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding-top: 1.2rem; padding-bottom: 1.2rem; }
+header { position: sticky; top: 0; z-index: 2; background: var(--night); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-top: .7rem; padding-bottom: .7rem; }
 .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font-weight: 600; }
 .brand img { width: 34px; height: 34px; }
-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; }
-nav a { color: var(--soft); text-decoration: none; font-size: .95rem; }
+nav { display: flex; gap: 1.25rem; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+nav::-webkit-scrollbar { display: none; }
+nav a { white-space: nowrap; padding: .3rem 0; color: var(--soft); text-decoration: none; font-size: .95rem; }
 nav a:hover { color: var(--ink); }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: center; padding-top: 2.5rem; padding-bottom: 5rem; }
 h1 { margin: 0; font-size: clamp(2.6rem, 6.4vw, 4.6rem); line-height: 1; letter-spacing: -.01em; font-weight: 700; color: var(--core); }
@@ -56,7 +58,7 @@ code, pre { font-family: var(--mono); }
 .read dt { font-size: .85rem; color: var(--soft); }
 .read dd { margin: 0; font-size: 1.3rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .small { font-size: .85rem; line-height: 1.55; color: var(--soft); margin: .9rem 0 0; }
-section { border-top: 1px solid var(--line); padding: 4rem 0; }
+section { scroll-margin-top: 3.6rem; border-top: 1px solid var(--line); padding: 4rem 0; }
 h2 { margin: 0 0 1.5rem; font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; font-weight: 600; }
 .does { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem 2.5rem; margin: 0; }
 .does dt { font-weight: 600; }
@@ -75,18 +77,33 @@ caption { text-align: left; color: var(--soft); font-size: .92rem; padding-botto
 th, td { text-align: right; padding: .6rem .8rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
 th:first-child { text-align: left; padding-left: 0; }
 thead th { color: var(--soft); font-weight: 500; font-size: .92rem; }
+h3 { margin: 2.8rem 0 .8rem; font-size: 1.25rem; line-height: 1.3; font-weight: 600; }
+.para, section ul, section ol { max-width: 44em; margin: 0 0 1rem; }
+section ul, section ol { padding-left: 1.3rem; }
+section li { margin-bottom: .35rem; }
+.scroll + .para, .pair + .para, .code + .para { margin-top: 1.5rem; }
+.para + .scroll, h3 + .scroll { margin-top: 1rem; }
+.para + .pair { margin-top: 1.5rem; }
+.pair + .pair { margin-top: 1.5rem; }
+.split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2rem; align-items: start; }
+.does.two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.words th, .words td { text-align: left; white-space: normal; vertical-align: top; padding-left: 0; padding-right: 1.5rem; }
+.words tbody th { font-weight: 500; min-width: 9rem; }
+.words td { color: var(--soft); min-width: 9rem; }
+.words code { font-size: .88em; color: var(--ink); overflow-wrap: anywhere; }
+.short { max-width: 36rem; }
 .text p { max-width: 44em; margin: 0 0 1rem; }
 footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.5rem; color: var(--soft); font-size: .92rem; }
-@media (max-width: 860px) { .hero, .pair { grid-template-columns: minmax(0, 1fr); } .hero { padding-top: 1rem; padding-bottom: 3.5rem; } .does { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
-@media (max-width: 560px) { .does { grid-template-columns: minmax(0, 1fr); } section { padding: 3rem 0; } }
+@media (max-width: 860px) { .hero, .pair, .split { grid-template-columns: minmax(0, 1fr); } .hero { padding-top: 1rem; padding-bottom: 3.5rem; } .does { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 560px) { .does, .does.two { grid-template-columns: minmax(0, 1fr); } section { padding: 3rem 0; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
-<header class="wrap">
+<header><div class="wrap bar">
   <a class="brand" href="#top"><img src="logo.svg" alt="" width="34" height="34">NEUSTARS</a>
-  <nav aria-label="Main"><a href="#results">Results</a><a href="#try">Try it</a><a href="#cite">Cite</a><a href="https://neustars.readthedocs.io">Manual</a></nav>
-</header>
+  <nav aria-label="Main"><a href="#install">Install</a><a href="#use">Use</a><a href="#models">Models</a><a href="#options">Options</a><a href="#observations">Observations</a><a href="#numbers">Numbers</a><a href="#physics">Physics</a><a href="#help">Help</a><a href="#cite">Cite</a></nav>
+</div></header>
 
 <main id="top">
 <div class="hero wrap">
@@ -129,7 +146,7 @@ footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.5rem; color: var
 <section><div class="wrap">
   <h2>What it calculates</h2>
   <dl class="does">
-    <div><dt>Equation of state</dt><dd>More than 800 listed models: relativistic mean-field, Skyrme, Gogny, BHF and CompOSE.</dd></div>
+    <div><dt>Equation of state</dt><dd>669 models ready to run: relativistic mean-field, Skyrme, Gogny and BHF. CompOSE tables and your own models can be added.</dd></div>
     <div><dt>Mass and radius</dt><dd>Stars up to the heaviest one, with a choice of crust.</dd></div>
     <div><dt>Tides</dt><dd>Love numbers and tidal deformability.</dd></div>
     <div><dt>Oscillations</dt><dd>Frequencies of radial and non-radial modes.</dd></div>
@@ -229,35 +246,95 @@ footer { border-top: 1px solid var(--line); padding: 1.8rem 0 2.5rem; color: var
   </div>
 </div></section>
 
-<section id="try"><div class="wrap">
-  <h2>Try it</h2>
-  <div class="pair" style="margin-top:0">
-    <div class="code"><div>Terminal<button class="copy" type="button" data-copy="sh" title="Copy" aria-label="Copy the terminal example"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="sh">neustars run ns NL3 IOPB DD2 SLy4 \
-  --show M@max,R@max,R@1.4,Lambda@1.4</pre></div>
-    <div class="code"><div>Python<button class="copy" type="button" data-copy="py" title="Copy" aria-label="Copy the Python example"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="py">import neustars
+<section id="install"><div class="wrap">
+  <h2>Install</h2>
+<p class="para">You need Python 3.12 or newer, on a Mac with Apple silicon (macOS 14 or newer) or on Linux with an Intel or AMD processor (Ubuntu 20.04 or newer). Other systems are not supported yet.</p><div class="pair"><div class="code"><div>Install<button class="copy" type="button" data-copy="c1" title="Copy" aria-label="Copy: Install"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c1">python3 -m pip install neustars</pre></div><div class="code"><div>Or in an environment of its own<button class="copy" type="button" data-copy="c2" title="Copy" aria-label="Copy: Or in an environment of its own"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c2">python3 -m venv ~/neustars-env
+source ~/neustars-env/bin/activate
+python3 -m pip install neustars</pre></div></div><div class="pair"><div class="code"><div>Check that it works<button class="copy" type="button" data-copy="c3" title="Copy" aria-label="Copy: Check that it works"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c3">neustars run ns NL3</pre></div><div class="code"><div>Update, or remove<button class="copy" type="button" data-copy="c4" title="Copy" aria-label="Copy: Update, or remove"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c4">python3 -m pip install --upgrade neustars
+python3 -m pip uninstall neustars</pre></div></div><p class="para">The check is right if the heaviest star of NL3 has 2.774 M☉ and a radius of 13.33 km. NEUSTARS runs on your own computer. After the installation it needs no internet and no account, and your results stay when you update or remove it.</p><div class="scroll"><table class="words"><thead><tr><th scope="col">If pip or the terminal says</th><th scope="col">Do this</th></tr></thead><tbody><tr><th scope="row"><code>No matching distribution found</code></th><td>Your Python or your computer does not fit. Look at the requirements above.</td></tr><tr><th scope="row"><code>externally-managed-environment</code></th><td>Install it in an environment of its own, as above.</td></tr><tr><th scope="row"><code>command not found: neustars</code></th><td>Type <code>python3 -m neustars</code> in its place, or activate the environment.</td></tr></tbody></table></div>
+</div></section>
+
+<section id="use"><div class="wrap">
+  <h2>Use it</h2>
+<p class="para">The terminal, Python and the screens give the same numbers and share one folder of results, so nothing is calculated twice.</p><div class="pair"><div class="code"><div>In a terminal<button class="copy" type="button" data-copy="c5" title="Copy" aria-label="Copy: In a terminal"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c5">neustars run ns NL3 IOPB DD2 SLy4 \
+  --show M@max,R@max,R@1.4,Lambda@1.4
+
+neustars run ns NL3 IOPB DD2 \
+  --plot MR --save mr.pdf</pre></div><div class="code"><div>In Python<button class="copy" type="button" data-copy="c6" title="Copy" aria-label="Copy: In Python"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c6">import neustars
 
 r = neustars.run("ns", "NL3")
-print(r["M@max"], r["R@1.4"])</pre></div>
-  </div>
-  <div class="scroll"><table>
-    <caption>What the terminal command gives, with the usual crust</caption>
+print(r["M@max"], r["R@1.4"])
+
+star = r.table("sequence")
+print(star["R"], star["M"])</pre></div></div><div class="scroll"><table>
+    <caption>What the first command gives</caption>
     <thead><tr><th scope="col">Model</th><th scope="col">Heaviest star (M☉)</th><th scope="col">Its radius (km)</th><th scope="col">Radius at 1.4 M☉ (km)</th><th scope="col">Λ at 1.4 M☉</th></tr></thead>
     <tbody>
       <tr><th scope="row">NL3</th><td>2.774</td><td>13.33</td><td>14.79</td><td>1276</td></tr>
       <tr><th scope="row">IOPB-I</th><td>2.149</td><td>11.93</td><td>13.26</td><td>685</td></tr>
       <tr><th scope="row">DD2</th><td>2.418</td><td>11.88</td><td>13.19</td><td>686</td></tr>
       <tr><th scope="row">SLy4</th><td>2.051</td><td>9.98</td><td>11.69</td><td>299</td></tr>
-    </tbody></table></div>
+    </tbody></table></div><h3>On screens in your browser</h3><div class="split"><div><p class="para">This command prints an address. Open it in the browser of the same computer, then:</p><ol><li>Open <b>Neutron Stars</b>, type NL3 in <b>Find</b> and tick the model.</li><li>Press <b>Run</b>. It takes some seconds.</li><li>Read the mass and radius in the tiles above the figures.</li><li>Press <b>CSV</b> to save the numbers, or <b>Report</b> for a PDF or a LaTeX folder.</li></ol></div><div class="code"><div>Start the screens<button class="copy" type="button" data-copy="c7" title="Copy" aria-label="Copy: Start the screens"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c7">neustars serve</pre></div></div><h3>What you can calculate</h3><div class="scroll"><table class="words"><thead><tr><th scope="col">System</th><th scope="col">Example</th><th scope="col">It gives</th></tr></thead><tbody><tr><th scope="row">Nuclear matter</th><td><code>neustars run nm NL3 SLy4 --show n0,E0,K0,J,L</code></td><td>NL3: K₀ 271.5, J 37.4 and L 118.5 MeV</td></tr><tr><th scope="row">Neutron stars</th><td><code>neustars run ns NL3</code></td><td>2.774 M☉ at most</td></tr><tr><th scope="row">with hyperons</th><td><code>neustars run ns NL3 --matter Y</code></td><td>2.316 M☉ at most</td></tr><tr><th scope="row">with oscillations</th><td><code>neustars run ns SLy4 --modes --show f_nonradial@1.4,f_radial@1.4</code></td><td>1.93 and 3.01 kHz at 1.4 M☉</td></tr><tr><th scope="row">Dark matter stars</th><td><code>neustars run dm DD2 --set dm.kind=fermion --set dm.m=1 --set dm.C=0 --set dm.f=0:0.1:0.05</code></td><td>2.418, 2.259 and 2.091 M☉ for 0, 5 and 10 %</td></tr><tr><th scope="row">Hot matter</th><td><code>neustars run hot NL3 --T 10</code></td><td>R at 1.4 M☉ grows from 14.79 to 15.21 km at 10 MeV</td></tr></tbody></table></div><h3>All commands</h3><div class="scroll"><table class="words"><thead><tr><th scope="col">Command</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><code>neustars run ns NL3 DD2</code></th><td>Calculates. The systems are <code>nm</code>, <code>ns</code>, <code>dm</code> and <code>hot</code>.</td></tr><tr><th scope="row"><code>neustars models --where 'K0&lt;240 L=40..60'</code></th><td>Lists models, here with conditions on their properties.</td></tr><tr><th scope="row"><code>neustars info NL3</code></th><td>Shows the parameters and papers of a model.</td></tr><tr><th scope="row"><code>neustars stored --system ns</code></th><td>Lists what is calculated already.</td></tr><tr><th scope="row"><code>neustars quantities ns</code></th><td>Lists every number that a result can hold, with its unit.</td></tr><tr><th scope="row"><code>neustars observables</code></th><td>Lists the measurements.</td></tr><tr><th scope="row"><code>neustars serve</code></th><td>Starts the screens.</td></tr><tr><th scope="row"><code>neustars python my.py</code></th><td>Runs a Python program of yours.</td></tr><tr><th scope="row"><code>neustars folder PATH</code></th><td>Chooses another data folder.</td></tr></tbody></table></div><h3>Useful options of run</h3><div class="scroll"><table class="words"><thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><code>--family RMF</code>, <code>--all</code></th><td>Takes a whole family, or every model that fits.</td></tr><tr><th scope="row"><code>--set NAME=VALUES</code></th><td>Sets any option. Values can be a list (<code>5,10,20</code>) or a range with its step (<code>0:0.1:0.02</code>).</td></tr><tr><th scope="row"><code>--cores 8</code></th><td>Calculates this many models at the same time.</td></tr><tr><th scope="row"><code>--show</code>, <code>--sort</code>, <code>--top</code></th><td>Chooses the numbers in the table, their order and how many rows.</td></tr><tr><th scope="row"><code>--where 'M@max&gt;2 R@1.4=11..13'</code></th><td>Keeps only the results that fulfil the conditions.</td></tr><tr><th scope="row"><code>--compare</code>, <code>--stats</code></th><td>Puts models side by side, or gives the smallest, mean and largest value.</td></tr><tr><th scope="row"><code>--plot MR --save mr.pdf</code></th><td>Draws a figure as PDF, SVG or PNG.</td></tr><tr><th scope="row"><code>--format csv --out stars.csv</code></th><td>Writes a table for other programs.</td></tr></tbody></table></div><h3>A scan and a selection in Python</h3><div class="code"><div>Python<button class="copy" type="button" data-copy="c8" title="Copy" aria-label="Copy: Python"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c8">import neustars
+
+# dark matter: two models, three mass fractions
+dark = {"kind": "fermion", "m": 1, "C": 0}
+scan = neustars.scan("dm", ["DD2", "NL3"], {"dm.f": [0.0, 0.05, 0.1]}, dm=dark, cores=4)
+print(scan["dm.f"], scan["M@max"])
+
+# keep the models with a heavy star and a radius between 11 and 13.5 km
+many = neustars.run("ns", ["NL3", "IOPB", "DD2", "SLy4"], cores=4)
+good = many.where("M@max&gt;2 R@1.4=11..13.5").sort("-M@max")
+print(good.names)
+many.plot("MR", "mr.pdf")</pre></div><p class="para">If one model fails, the others go on; <code>many.failed</code> lists it with the reason. Results can be handed to <code>pandas.DataFrame</code>.</p>
+</div></section>
+
+<section id="models"><div class="wrap">
+  <h2>Models</h2>
+<p class="para">669 models are ready to run, most of them from the collection of <a href="https://doi.org/10.1103/PhysRevC.109.055801">Sun, Bhattiprolu and Lattimer (2024)</a>. Each has a name and a fixed ID, such as RMF-060 for NL3, and either can be typed.</p><div class="scroll"><table class="words"><thead><tr><th scope="col">Family</th><th scope="col">Models</th><th scope="col">What acts between the nucleons</th></tr></thead><tbody><tr><th scope="row">RMF</th><td>366</td><td>Mesons with constant couplings</td></tr><tr><th scope="row">Skyrme</th><td>255</td><td>Contact forces that depend on momentum and density</td></tr><tr><th scope="row">DD-RMF</th><td>20</td><td>Mesons whose couplings depend on the density</td></tr><tr><th scope="row">Gogny</th><td>13</td><td>Forces of finite range</td></tr><tr><th scope="row">BHF fits</th><td>9, and 4 for hot matter</td><td>Bare forces between two and three nucleons</td></tr><tr><th scope="row">RMF point coupling</th><td>6</td><td>Contact terms in place of mesons</td></tr></tbody></table></div><h3>CompOSE tables</h3><p class="para">NEUSTARS also lists 161 tables of <a href="https://compose.obspm.fr">CompOSE</a>. Save the <code>eos.zip</code> of a table from its website and open it on the <b>CompOSE</b> screen. It then runs like the other models for stars.</p><h3>Models of your own</h3><p class="para">Add them on the screen <b>My Models</b>. A preview shows their properties before you save, and <b>Export</b> makes one file that you can give to others.</p><div class="scroll"><table class="words"><thead><tr><th scope="col">You give</th><th scope="col">Runs in</th></tr></thead><tbody><tr><th scope="row">Saturation properties or couplings</th><td>Everything that the family allows</td></tr><tr><th scope="row">A table of density, energy density and pressure</th><td>Stars</td></tr><tr><th scope="row">A formula for the energy per nucleon E(n, δ)</th><td>Cold nuclear matter and stars</td></tr><tr><th scope="row">A program for E(n, δ), in Python or another language</th><td>Cold nuclear matter and stars</td></tr></tbody></table></div>
+</div></section>
+
+<section id="options"><div class="wrap">
+  <h2>Options</h2>
+<h3>Neutron stars</h3><div class="scroll"><table class="words"><thead><tr><th scope="col">Option</th><th scope="col">Choices</th></tr></thead><tbody><tr><th scope="row">Matter in the core</th><td>Nucleons, electrons and muons; with hyperons; with hyperons and Δ. The last two need an RMF model with constant couplings.</td></tr><tr><th scope="row">Hyperon couplings</th><td>SU(6) or SU(3), with potential depths that you can change</td></tr><tr><th scope="row">Crust</th><td>HZD-NV (usual), BPS-NV or SLy</td></tr><tr><th scope="row">Oscillation modes</th><td>Radial mode and quadrupole f-mode, for every star</td></tr></tbody></table></div><h3>Dark matter</h3><div class="scroll"><table class="words"><thead><tr><th scope="col">Kind</th><th scope="col">Name</th><th scope="col">What you set</th></tr></thead><tbody><tr><th scope="row">Fermions, second fluid</th><td><code>fermion</code></td><td>Mass <code>dm.m</code> (GeV), repulsion <code>dm.C</code> (fm²), mass fraction <code>dm.f</code></td></tr><tr><th scope="row">Fermions with σ/m, second fluid</th><td><code>fermion_s</code></td><td>Mass <code>dm.m</code> (GeV), cross section per mass <code>dm.s</code> (cm²/g), mass fraction <code>dm.f</code></td></tr><tr><th scope="row">Bosons, second fluid</th><td><code>boson</code></td><td>Mass <code>dm.m</code> (GeV), self-coupling <code>dm.lam</code>, mass fraction <code>dm.f</code></td></tr><tr><th scope="row">Higgs portal, one fluid (RMF only)</th><td><code>higgs</code></td><td>Fermi momentum <code>dm.kF</code> (GeV)</td></tr><tr><th scope="row">Neutron decay, one fluid</th><td><code>ndecay</code></td><td>Self-interaction <code>dm.G</code> (fm²)</td></tr></tbody></table></div><h3>Hot matter</h3><p class="para">Hold the temperature (up to 100 MeV) or the entropy per baryon fixed. Neutrinos can leave the matter or be trapped in it. This needs an RMF or DD-RMF model, or one of the four hot BHF fits.</p>
+</div></section>
+
+<section id="observations"><div class="wrap">
+  <h2>Compare with observations</h2>
+<p class="para">NEUSTARS holds 50 published measurements and says which of them each model meets. This is not a probability, and some measurements exclude each other, so name the ones you trust.</p><div class="scroll"><table class="words short"><thead><tr><th scope="col">Kind</th><th scope="col">Number</th></tr></thead><tbody><tr><th scope="row">Mass and radius from X-rays, with NICER</th><td>18</td></tr><tr><th scope="row">Pulsar masses</th><td>17</td></tr><tr><th scope="row">Nuclear matter and laboratories</th><td>6</td></tr><tr><th scope="row">Gravitational waves: tides, radius and other limits</th><td>5</td></tr><tr><th scope="row">Limits on the heaviest star</th><td>3</td></tr><tr><th scope="row">Radius at 1.4 M☉</th><td>1</td></tr></tbody></table></div><div class="pair"><div class="code"><div>Compare two models with GW170817<button class="copy" type="button" data-copy="c9" title="Copy" aria-label="Copy: Compare two models with GW170817"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c9">neustars run ns NL3 SLy4 --observables \
+  --only 'GW170817 tidal'</pre></div><div class="code"><div>Keep the models that two measurements allow<button class="copy" type="button" data-copy="c10" title="Copy" aria-label="Copy: Keep the models that two measurements allow"><svg class="i-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><svg class="i-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></button></div><pre id="c10">neustars run ns --family DDRMF \
+  --allowed 'J0740 fonseca,GW170817 tidal' \
+  --sort R@1.4</pre></div></div><p class="para">The first answer: SLy4 is inside the range of GW170817 and NL3 is outside. The second keeps 2 of 20 models, both versions of TW99. The papers and licences of all data are on the page <a href="https://neustars.readthedocs.io/en/latest/credits.html">Data Credits</a>.</p>
+</div></section>
+
+<section id="numbers"><div class="wrap">
+  <h2>Numbers and files</h2>
+<p class="para">Behind the @ stands the star: <code>max</code> is the heaviest one, and <code>1.4</code> and <code>2.0</code> are its mass in M☉.</p><div class="scroll"><table class="words"><thead><tr><th scope="col">Name</th><th scope="col">Meaning</th><th scope="col">Unit</th></tr></thead><tbody><tr><th scope="row"><code>M@max</code></th><td>Mass of the heaviest star</td><td>M☉</td></tr><tr><th scope="row"><code>R@1.4</code></th><td>Radius</td><td>km</td></tr><tr><th scope="row"><code>Lambda@1.4</code></th><td>Tidal deformability</td><td></td></tr><tr><th scope="row"><code>k2@1.4</code></th><td>Love number</td><td></td></tr><tr><th scope="row"><code>I@1.4</code></th><td>Moment of inertia</td><td>10⁴⁵ g cm²</td></tr><tr><th scope="row"><code>nc@1.4</code></th><td>Central baryon density</td><td>fm⁻³</td></tr><tr><th scope="row"><code>z@1.4</code></th><td>Surface redshift</td><td></td></tr><tr><th scope="row"><code>f_nonradial@1.4</code>, <code>f_radial@1.4</code></th><td>Frequencies of the f-mode and the radial mode</td><td>kHz</td></tr><tr><th scope="row"><code>n0</code>, <code>E0</code>, <code>K0</code></th><td>Saturation density, energy and incompressibility</td><td>fm⁻³, MeV, MeV</td></tr><tr><th scope="row"><code>J</code>, <code>L</code>, <code>Ksym</code></th><td>Symmetry energy, its slope and its curvature</td><td>MeV</td></tr><tr><th scope="row"><code>Mstar</code></th><td>Effective mass over nucleon mass</td><td></td></tr><tr><th scope="row"><code>n_DU_e</code></th><td>Density at which direct Urca cooling starts</td><td>fm⁻³</td></tr><tr><th scope="row"><code>M_chi@1.4</code>, <code>R_chi@1.4</code></th><td>Mass and radius of the dark matter</td><td>M☉, km</td></tr></tbody></table></div><h3>Files of a result</h3><p class="para">Results are plain files in <code>~/neustars</code>. Figures and tables that you save go into its folder <code>exports</code>, unless you give a full path. Nothing is overwritten.</p><div class="scroll"><table class="words"><thead><tr><th scope="col">File</th><th scope="col">Content</th></tr></thead><tbody><tr><th scope="row"><code>result.json</code></th><td>Model, options, all numbers with units, and notes</td></tr><tr><th scope="row"><code>eos.dat</code></th><td>Equation of state with its crust</td></tr><tr><th scope="row"><code>sequence.dat</code></th><td>One line for each star</td></tr><tr><th scope="row"><code>beta.dat</code></th><td>Composition of the core</td></tr><tr><th scope="row"><code>references.bib</code></th><td>The papers to cite</td></tr></tbody></table></div>
+</div></section>
+
+<section id="physics"><div class="wrap">
+  <h2>Physics and limits</h2>
+  <dl class="does two">
+    <div><dt>Structure</dt><dd>The equations of <a href="https://doi.org/10.1103/PhysRev.55.364">Tolman</a>, <a href="https://doi.org/10.1103/PhysRev.55.374">Oppenheimer and Volkoff</a>, for matter in beta equilibrium without net charge.</dd></div>
+    <div><dt>Tides and moment of inertia</dt><dd>The methods of <a href="https://doi.org/10.1086/533487">Hinderer (2008)</a> and <a href="https://doi.org/10.1086/149400">Hartle (1967)</a>.</dd></div>
+    <div><dt>Oscillations</dt><dd>Radial modes after <a href="https://doi.org/10.1086/147938">Chandrasekhar (1964)</a>; the f-mode in full general relativity.</dd></div>
+    <div><dt>Dark matter as a second fluid</dt><dd>The two fluids act on each other only through gravity.</dd></div>
+  </dl><h3>Checked against published numbers</h3><ul><li>262 RMF models agree with Table VII of <a href="https://doi.org/10.1103/PhysRevC.90.055203">Dutra et al. (2014)</a>.</li><li>NL3, FSUGold, DD2, PC-PK1, SLy4 and D1M agree with the tables of Sun et al. (2024).</li></ul><h3>What it does not include</h3><ul><li>Stars do not rotate, except slowly for the moment of inertia, and have no magnetic field.</li><li>The core is uniform: no quarks, no pion or kaon condensate and no superfluidity. CompOSE tables can hold other matter.</li><li>The crust is one of three published crusts, joined to the core.</li><li>Hot stars have a cold crust, and hot matter has no hyperons.</li><li>Non-relativistic models can have a sound speed above that of light at high density.</li></ul><p class="para">All equations are on the page <a href="https://neustars.readthedocs.io/en/latest/equations.html">Equations</a> of the manual.</p>
+</div></section>
+
+<section id="help"><div class="wrap">
+  <h2>If something goes wrong</h2>
+<div class="scroll"><table class="words"><thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead><tbody><tr><th scope="row"><code>These options cannot be used with …</code></th><td>The family of the model does not fit. Hyperons, for example, need an RMF model.</td></tr><tr><th scope="row"><code>before the maximum mass is reached</code></th><td>The model ends at too low a density. Use one that goes higher.</td></tr><tr><th scope="row"><code>no neutron stars</code></th><td>The pressure of this model is not positive or falls, so it cannot describe a star.</td></tr><tr><th scope="row"><code>Not in your folder yet: …</code></th><td>Save this CompOSE table from its website and open it first.</td></tr><tr><th scope="row"><code>The token is no longer valid</code></th><td>Open the new address that <code>neustars serve</code> prints.</td></tr><tr><th scope="row"><code>The star engine does not load</code></th><td>Install NEUSTARS again.</td></tr><tr><th scope="row"><code>This folder is synchronised by …</code></th><td>Choose a data folder outside iCloud, Dropbox and similar services.</td></tr></tbody></table></div><p class="para">More messages are on the page <a href="https://neustars.readthedocs.io/en/latest/problems.html">Problems</a>. If nothing helps, <a href="https://harishchandradas.com/contacts.html">write to me</a> with the message, the model, the options and your version of NEUSTARS.</p>
 </div></section>
 
 <section id="cite"><div class="wrap text">
   <h2>Citation and licence</h2>
   <p>In a publication, name NEUSTARS with its version, and cite the original papers of the models and observations you use. Every result comes with their BibTeX entries.</p>
   <p>NEUSTARS is free for research, teaching and private study, and your results are yours. It may not be sold, changed or passed on without written permission. Read the <a href="https://neustars.readthedocs.io/en/latest/licence.html">full licence</a>.</p>
+  <p>The models and the observation data are the work of their authors and keep their own licences. NEUSTARS is given as it is, without a promise that it is correct.</p>
 </div></section>
 </main>
 
-<footer><div class="wrap">NEUSTARS is made by <a href="https://harishchandradas.com">Harish Chandra Das</a>. Questions and problems: <a href="https://harishchandradas.com/contacts.html">contact</a>.</div></footer>
+<footer><div class="wrap">NEUSTARS is made by <a href="https://harishchandradas.com">Harish Chandra Das</a>. Questions and problems: <a href="https://harishchandradas.com/contacts.html">contact</a>. <a href="https://neustars.readthedocs.io">Manual</a>, <a href="https://pypi.org/project/neustars">PyPI</a>, <a href="https://github.com/neustars-lab/neustars">GitHub</a>.</div></footer>
 
 <script>
 // Radius (km) and tidal deformability at 1.00, 1.02, 1.04 ... solar masses; the last entry is the heaviest star.
